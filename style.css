@@ -1,0 +1,179 @@
+/* Basic page style */
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#bca3b58c;
+}
+
+/* Header */
+header{
+background:rgb(122, 147, 147);
+color:rgba(16,14,14,0.726);
+padding:20px;
+text-align:center;
+}
+
+/* Navigation menu */
+nav a{
+color:rgb(16,13,13);
+margin:15px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:rgb(188,119,125);
+}
+
+/* Hero section */
+.hero{
+background:#a596a5;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+max-width:600px;
+margin:auto;
+line-height:1.6;
+}
+
+/* Featured section */
+.featured{
+text-align:center;
+padding:40px 20px;
+max-width:800px;
+margin:auto;
+}
+
+/* Gallery grid layout */
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:30px;
+}
+
+/* Photo card */
+.photo-card{
+text-align:center;
+}
+
+/* Images */
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+transition:0.3s;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* Hover effect */
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* Caption style */
+.photo-card p{
+margin-top:8px;
+font-size:16px;
+font-weight:bold;
+color:#222;
+letter-spacing:0.5px;
+}
+
+/* About section */
+.about{
+max-width:800px;
+margin:auto;
+padding:50px 20px;
+line-height:1.7;
+text-align:center;
+font-size:18px;
+}
+
+/* Contact form */
+.contact-form{
+text-align:center;
+padding:40px;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:300px;
+padding:10px;
+margin:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact-form button{
+padding:10px 20px;
+background:black;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+/* Footer */
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+/* Lightbox */
+#lightbox{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+display:none;
+justify-content:center;
+align-items:center;
+}
+
+#lightbox img{
+max-width:90%;
+max-height:90%;
+}
+
+/* Tablet Responsive */
+@media (max-width:768px){
+
+.gallery{
+grid-template-columns:repeat(2,1fr);
+}
+
+.hero h2{
+font-size:28px;
+}
+
+}
+
+/* Mobile Responsive */
+@media (max-width:500px){
+
+.gallery{
+grid-template-columns:repeat(1,1fr);
+}
+
+nav a{
+display:block;
+margin:10px;
+}
+
+}

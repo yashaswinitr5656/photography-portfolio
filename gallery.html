@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Photo Gallery</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Photo Gallery</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="gallery.html">Gallery</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<h2 style="text-align:center">My Photos</h2>
+
+<div class="gallery">
+
+<div class="photo-card">
+<img src="images/photo1.png">
+<p>Peacock Feather in the Wild</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo2.png">
+<p>Nature View Near My Home</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo3.png">
+<p>Peaceful River Under the Blue Sky</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo4.png">
+<p>Raindrops Resting on a Leaf</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo5.png">
+<p>Butterfly in a Moment of Stillness</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo6.png">
+<p>Blooming Yellow Flowers</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo7.png">
+<p>Quiet Lakeside Nature</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo8.png">
+<p>Night Blooming Flower</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo9.png">
+<p>Trees at Twilight</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo10.png">
+<p>Sun Rays Breaking Through Clouds</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo11.png">
+<p>Pathway Through the Green Forest</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo12.png">
+<p>Wild Flower in the Garden</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo13.png">
+<p>Village Rooftops at Dusk</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo14.png">
+<p>Whispers of the Evening Sky</p>
+</div>
+
+<div class="photo-card">
+<img src="images/photo15.png">
+<p>Traditional House in Nature</p>
+</div>
+
+</div>
+
+<div id="lightbox">
+<img id="lightbox-img">
+</div>
+
+<script>
+
+const images = document.querySelectorAll(".gallery img");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+
+images.forEach(img => {
+img.addEventListener("click", () => {
+lightbox.style.display = "flex";
+lightboxImg.src = img.src;
+});
+});
+
+lightbox.addEventListener("click", () => {
+lightbox.style.display = "none";
+});
+
+</script>
+
+</body>
+</html>
